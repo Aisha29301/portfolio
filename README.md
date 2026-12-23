@@ -2,6 +2,8 @@
 
 Personal portfolio for **Aishwarya Lokhande** — Software Engineer building fintech backend systems with Java & Spring Boot in Pune, India.
 
+**Live site:** https://aishwaryalokhande-dev.vercel.app
+
 ## Stack
 - **Next.js 16** (App Router) · **TypeScript** · **Tailwind CSS**
 - Fonts: Playfair Display (display) · Epilogue (body) · JetBrains Mono (code)
